@@ -1,15 +1,15 @@
 {
-  "lastRunAt": "2026-11-09T00:24:41.409Z",
+  "lastRunAt": "2026-11-16T00:36:21.095Z",
   "lastAddedCount": 23,
-  "totalAutoBattles": 142,
+  "totalAutoBattles": 165,
   "skipped": {
-    "already-exists": 72,
-    "older-than-cutoff": 140,
+    "already-exists": 59,
+    "older-than-cutoff": 141,
+    "missing-published-at": 16,
     "channel-error:@SHINADMCBATTLE": 1,
     "channel-error:@Hiphop_ABEMA": 1,
     "no-vs-in-title": 2,
-    "non-battle-keyword": 3,
-    "too-short": 2,
-    "invalid-mc-names": 2
+    "non-battle-keyword": 2,
+    "too-short": 1
   }
 }
