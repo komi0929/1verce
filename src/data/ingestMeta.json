@@ -1,13 +1,15 @@
 {
-  "lastRunAt": "2026-11-23T01:19:07.318Z",
-  "lastAddedCount": 23,
-  "totalAutoBattles": 188,
+  "lastRunAt": "2026-11-30T02:21:57.981Z",
+  "lastAddedCount": 33,
+  "totalAutoBattles": 221,
   "skipped": {
-    "already-exists": 77,
-    "older-than-cutoff": 166,
-    "no-vs-in-title": 4,
-    "non-battle-keyword": 12,
-    "too-short": 3,
-    "shorts": 4
+    "older-than-cutoff": 163,
+    "already-exists": 71,
+    "no-vs-in-title": 3,
+    "too-short": 2,
+    "invalid-mc-names": 2,
+    "shorts": 5,
+    "non-battle-keyword": 9,
+    "unknown-tournament": 1
   }
 }
