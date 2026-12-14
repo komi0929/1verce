@@ -1,14 +1,13 @@
 {
-  "lastRunAt": "2026-12-07T02:11:52.724Z",
-  "lastAddedCount": 48,
-  "totalAutoBattles": 269,
+  "lastRunAt": "2026-12-14T09:17:39.756Z",
+  "lastAddedCount": 40,
+  "totalAutoBattles": 309,
   "skipped": {
-    "older-than-cutoff": 148,
-    "already-exists": 52,
+    "older-than-cutoff": 139,
+    "already-exists": 76,
     "no-vs-in-title": 2,
-    "too-short": 21,
-    "non-battle-keyword": 6,
-    "shorts": 9,
-    "oembed-unavailable": 3
+    "too-short": 16,
+    "non-battle-keyword": 7,
+    "shorts": 9
   }
 }
